@@ -1,560 +1,560 @@
 {
   "sources": {
     "js-lee-AI/awesome-llm-agent-papers": {
-      "readme_sha256": "e90ecb89cf338c6786feff0757adcea10310ad837a805cc2209e4055f2ae941b",
+      "readme_sha256": "84204c5a3b1481e9cb70d1103e836dca1cdc1971d18ff04e8f82d639e13d52ee",
       "readme_url": "https://raw.githubusercontent.com/js-lee-AI/awesome-llm-agent-papers/HEAD/README.md",
-      "source_updated_at": "2026-12-22",
-      "last_checked_at": "2026-12-25",
-      "candidate_count": 597
+      "source_updated_at": "2026-12-26",
+      "last_checked_at": "2026-12-26",
+      "candidate_count": 607
     },
     "VoltAgent/awesome-ai-agent-papers": {
       "readme_sha256": "20e9f510e0e56985f6214295f8bd16d252032ab9a28a33de6fc0f4110a285cd5",
       "readme_url": "https://raw.githubusercontent.com/VoltAgent/awesome-ai-agent-papers/HEAD/README.md",
       "source_updated_at": "2026-12-22",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 425
     },
     "atfortes/awesome-llm-reasoning": {
       "readme_sha256": "5b0397ef62cc83c9ec05ec66a0d5348869e9ee6b4e30fa8749bddfd41abe1967",
       "readme_url": "https://raw.githubusercontent.com/atfortes/awesome-llm-reasoning/HEAD/README.md",
       "source_updated_at": "2026-04-20",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 144
     },
     "AIDASLab/Awesome-Diffusion-LLM": {
       "readme_sha256": "9b1555dcc2924f2889dc6e6bc428aecba8a55a85d3a63ac43d6fed3336cb3933",
       "readme_url": "https://raw.githubusercontent.com/AIDASLab/Awesome-Diffusion-LLM/HEAD/README.md",
       "source_updated_at": "2026-12-22",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 1091
     },
     "VILA-Lab/Awesome-DLMs": {
       "readme_sha256": "a50f1b2ab735ffea5d11a551d5a0514cca66ecf978cbc8b3c1bcefbc4bbdee3a",
       "readme_url": "https://raw.githubusercontent.com/VILA-Lab/Awesome-DLMs/HEAD/README.md",
       "source_updated_at": "2026-10-02",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 562
     },
     "mawady/awesome-computer-vision-resources": {
       "readme_sha256": "66c868ca3c85c6d3d910834bfaf44323757914126f95a5dca7465e7299cfc75c",
       "readme_url": "https://raw.githubusercontent.com/mawady/awesome-computer-vision-resources/HEAD/README.md",
       "source_updated_at": "2026-11-13",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 13
     },
     "umitkacar/awesome-vision-models": {
       "readme_sha256": "37abdf687f5f29966b9be84bef832ce9d11b6384b5a10db92edb330480d56425",
       "readme_url": "https://raw.githubusercontent.com/umitkacar/awesome-vision-models/HEAD/README.md",
       "source_updated_at": "2025-11-10",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 16
     },
     "zli12321/Vision-Language-Models-Overview": {
       "readme_sha256": "530c5c8bb34c9dc140f0ad028f0ec9c891338cd3920e52ebf10e40e8e7c6a9ab",
       "readme_url": "https://raw.githubusercontent.com/zli12321/Vision-Language-Models-Overview/HEAD/README.md",
       "source_updated_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 517
     },
     "jingyi0000/VLM_survey": {
       "readme_sha256": "023151c71f8bcd59af9ce3002ae2fe9188388a5ddcd6b9d4a050958fa0ea11fe",
       "readme_url": "https://raw.githubusercontent.com/jingyi0000/VLM_survey/HEAD/README.md",
       "source_updated_at": "2026-11-16",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 266
     },
     "OpenEnvision/Awesome-Multimodal-Modeling": {
       "readme_sha256": "38322e13e83205bfa4d600fc14170e2f5943eb8fd3efd60797b6d6c9b823abe7",
       "readme_url": "https://raw.githubusercontent.com/OpenEnvision/Awesome-Multimodal-Modeling/HEAD/README.md",
       "source_updated_at": "2026-12-11",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 417
     },
     "BradyFU/Awesome-Multimodal-Large-Language-Models": {
       "readme_sha256": "94bd5acc86d1d9ded91335b4e344ef8d8507133b5ca2c333de2beede4d8a55e1",
       "readme_url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/HEAD/README.md",
       "source_updated_at": "2026-12-25",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 472
     },
     "lchen1019/awesome-mllm-benchmarks": {
       "readme_sha256": "b6d46e736d0f3351137f6707ddbc1966ab6149bff78310ea448ebcc20dc8e19d",
       "readme_url": "https://raw.githubusercontent.com/lchen1019/awesome-mllm-benchmarks/HEAD/README.md",
       "source_updated_at": "2026-12-04",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 142
     },
     "wangkai930418/awesome-diffusion-categorized": {
       "readme_sha256": "a646579832f17f8ec8b7b73cc30f5b1838569ab50b64b86d8bf302519cd01615",
       "readme_url": "https://raw.githubusercontent.com/wangkai930418/awesome-diffusion-categorized/HEAD/README.md",
       "source_updated_at": "2026-03-16",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 3785
     },
     "huan-yin/Awesome-Image-Generation-Model": {
       "readme_sha256": "445e7ce7808dfaa2ea2281dcf1966dcda3b9c20b6476644df3249be50c95edf4",
       "readme_url": "https://raw.githubusercontent.com/huan-yin/Awesome-Image-Generation-Model/HEAD/README.md",
       "source_updated_at": "2026-10-19",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 67
     },
     "diff-usion/Awesome-Diffusion-Models": {
       "readme_sha256": "2dbfaa72a37eec62c6c01e218c086df55758bd800aef3bc2e49eb4018e390582",
       "readme_url": "https://raw.githubusercontent.com/diff-usion/Awesome-Diffusion-Models/HEAD/README.md",
       "source_updated_at": "2023-11-05",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 2636
     },
     "lixinustc/Awesome-diffusion-model-for-image-processing": {
       "readme_sha256": "5df7b125151a3d91cc5c93b32de0e9d98c7f3379dbf666520e97b1435653385a",
       "readme_url": "https://raw.githubusercontent.com/lixinustc/Awesome-diffusion-model-for-image-processing/HEAD/README.md",
       "source_updated_at": "2026-04-08",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 235
     },
     "kongzhecn/awesome-video-generation": {
       "readme_sha256": "0fb89b36ac98dc6013e142d12df6b325cbf08c0b775b493db494d0017e6b10a5",
       "readme_url": "https://raw.githubusercontent.com/kongzhecn/awesome-video-generation/HEAD/README.md",
       "source_updated_at": "2026-06-17",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 589
     },
     "AlonzoLeeeooo/awesome-video-generation": {
       "readme_sha256": "ac6c872a1e6b8b1dc856d6372588b1ea04100f0cabdca07a652d24d67cb08b3c",
       "readme_url": "https://raw.githubusercontent.com/AlonzoLeeeooo/awesome-video-generation/HEAD/README.md",
       "source_updated_at": "2026-12-15",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 1300
     },
     "people-robots/Awesome-Video-Generation-Post-Training": {
       "readme_sha256": "dbee16dbe3113caf6daf952c0958f52217cf09be6f67c0c4ea84ba871b8a399f",
       "readme_url": "https://raw.githubusercontent.com/people-robots/Awesome-Video-Generation-Post-Training/HEAD/README.md",
       "source_updated_at": "2026-12-20",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 562
     },
     "AudioLLMs/Awesome-Audio-LLM": {
       "readme_sha256": "2adc3b98fd41528ff99e0b22a88e3c84662b45b26df526093c08b5a983bda6d2",
       "readme_url": "https://raw.githubusercontent.com/AudioLLMs/Awesome-Audio-LLM/HEAD/docs/data.json",
       "source_updated_at": "2026-12-21",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 125
     },
     "metame-ai/awesome-audio-plaza": {
       "readme_sha256": "85ba97b441a9559323339357ab9133fba670f90ac2b613db89f579f2986e26d9",
       "readme_url": "https://raw.githubusercontent.com/metame-ai/awesome-audio-plaza/HEAD/README.md",
       "source_updated_at": "2025-11-02",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 133
     },
     "juhayna-zh/Awesome-Music-Generation-Papers": {
       "readme_sha256": "0caebb4fde9043a87bcedc3a48567214c9a0d7b8bb3eec7553f0fcb9441324be",
       "readme_url": "https://raw.githubusercontent.com/juhayna-zh/Awesome-Music-Generation-Papers/HEAD/README.md",
       "source_updated_at": "2026-04-24",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 49
     },
     "justimyhxu/awesome-3D-generation": {
       "readme_sha256": "ff63bb4dc9f761caafd86fd687a0815c538dbd4b2381dc4b0c325217e95fccc2",
       "readme_url": "https://raw.githubusercontent.com/justimyhxu/awesome-3D-generation/HEAD/README.md",
       "source_updated_at": "2023-03-09",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 113
     },
     "Yimi81/awesome-spatial-reasoning-scene-generation": {
       "readme_sha256": "eea4ffdb242582159c5713695ee79e3c232560652fea286b643fb2c18ef685ce",
       "readme_url": "https://raw.githubusercontent.com/Yimi81/awesome-spatial-reasoning-scene-generation/HEAD/README.md",
       "source_updated_at": "2026-07-03",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 120
     },
     "AIDC-AI/Awesome-Unified-Multimodal-Models": {
       "readme_sha256": "e0fd5c2562393fbcc4d1db95d40648b6e5b54510779083e73aed763e68a68952",
       "readme_url": "https://raw.githubusercontent.com/AIDC-AI/Awesome-Unified-Multimodal-Models/HEAD/README.md",
       "source_updated_at": "2026-03-24",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 216
     },
     "showlab/Awesome-Unified-Multimodal-Models": {
       "readme_sha256": "77111c4c6da7f3e000a7583c01345dce957f934a3cb0f47e26483c469d6eeb56",
       "readme_url": "https://raw.githubusercontent.com/showlab/Awesome-Unified-Multimodal-Models/HEAD/README.md",
       "source_updated_at": "2025-10-10",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 71
     },
     "Purshow/Awesome-Unified-Multimodal": {
       "readme_sha256": "40263c544663387e566ff11fa1466930e724a0e43117eb0ff440d1f8b654c247",
       "readme_url": "https://raw.githubusercontent.com/Purshow/Awesome-Unified-Multimodal/HEAD/README.md",
       "source_updated_at": "2026-01-08",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 79
     },
     "zchoi/Awesome-Embodied-Robotics-and-Agent": {
-      "readme_sha256": "127f2dca4920ada90cfc5d6d8e7f4c5d2d699ffe7e5419ea88d40472dbd46467",
+      "readme_sha256": "9d3c75e10f26e5d21d1e0b207e8bb1c76287b053667a4f8b47ca80604f7a504f",
       "readme_url": "https://raw.githubusercontent.com/zchoi/Awesome-Embodied-Robotics-and-Agent/HEAD/README.md",
-      "source_updated_at": "2026-12-24",
-      "last_checked_at": "2026-12-25",
-      "candidate_count": 174
+      "source_updated_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
+      "candidate_count": 175
     },
     "junyuan-fang/awesome-physical-ai": {
       "readme_sha256": "c1a647bd70ed483c6fc06c6fb79d07bae035e927691cba50d838db0bde04dece",
       "readme_url": "https://raw.githubusercontent.com/junyuan-fang/awesome-physical-ai/HEAD/README.md",
       "source_updated_at": "2026-12-21",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 107
     },
     "yueen-ma/Awesome-VLA": {
       "readme_sha256": "1346b2e17c9985225da42658c0e81ff0c3576e6c3bc18aeb9f774e67882c4c53",
       "readme_url": "https://raw.githubusercontent.com/yueen-ma/Awesome-VLA/HEAD/README.md",
       "source_updated_at": "2026-12-04",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 175
     },
     "jonyzhang2023/awesome-embodied-vla-va-vln": {
       "readme_sha256": "988efb1bb2911fbee0d42cb1555e76a5b59d9d1d3450e287293f56e30fe33587",
       "readme_url": "https://raw.githubusercontent.com/jonyzhang2023/awesome-embodied-vla-va-vln/HEAD/README.md",
       "source_updated_at": "2026-09-15",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 681
     },
     "JiahuaDong/Awesome-World-Models": {
       "readme_sha256": "2e2cb6197f22afa1bfc03788f1fe12a8be23f204a860625b669953a8335f1eb4",
       "readme_url": "https://raw.githubusercontent.com/JiahuaDong/Awesome-World-Models/HEAD/README.md",
       "source_updated_at": "2026-08-12",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 232
     },
     "NeuraLiying/Awesome-World-Models": {
       "readme_sha256": "af4febd799829c725adddcfa904d832458ad6a5a1ad38dfb4b0202175a7a2fee",
       "readme_url": "https://raw.githubusercontent.com/NeuraLiying/Awesome-World-Models/HEAD/README.md",
       "source_updated_at": "2026-10-12",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 323
     },
     "FreedomIntelligence/Awesome-AI4Med": {
       "readme_sha256": "a6d1f9bcb2ce27b38260f9f9baf4524bc6162a41d41e6e786b18a167ad4f2459",
       "readme_url": "https://raw.githubusercontent.com/FreedomIntelligence/Awesome-AI4Med/HEAD/README.md",
       "source_updated_at": "2026-08-04",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 63
     },
     "fabianofilho/awesome-medical-ai": {
       "readme_sha256": "5c2d31b11d6b374aab0f3160f35432d13840576d13f1dd1d83cd09feca7fe872",
       "readme_url": "https://raw.githubusercontent.com/fabianofilho/awesome-medical-ai/HEAD/README.md",
       "source_updated_at": "2026-12-06",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 126
     },
     "richard-peng-xia/awesome-multimodal-in-medical-imaging": {
       "readme_sha256": "e5b8b7c058b867a924324d4124a75fcd351e718866596651dee8a4baf579b20c",
       "readme_url": "https://raw.githubusercontent.com/richard-peng-xia/awesome-multimodal-in-medical-imaging/HEAD/README.md",
       "source_updated_at": "2026-11-22",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 283
     },
     "mk-runner/Awesome-Radiology-Report-Generation": {
-      "readme_sha256": "5060e12b0e56680629a8272deac3ffc23d711b7a458014af8b87441eb548391d",
+      "readme_sha256": "2202e96d9989b14d5a8957bcf19292da602cbfdf5907b78b36191bdcea4e65f5",
       "readme_url": "https://raw.githubusercontent.com/mk-runner/Awesome-Radiology-Report-Generation/HEAD/README.md",
-      "source_updated_at": "2026-12-24",
-      "last_checked_at": "2026-12-25",
-      "candidate_count": 694
+      "source_updated_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
+      "candidate_count": 697
     },
     "Dragon-Wu/awesome-medical-report-generation": {
       "readme_sha256": "a8f64148e4bd6928d62dfcd246094b90e54ee2048cc96c7fb279b1940df77d5c",
       "readme_url": "https://raw.githubusercontent.com/Dragon-Wu/awesome-medical-report-generation/HEAD/README.md",
       "source_updated_at": "2024-02-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 34
     },
     "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare": {
       "readme_sha256": "631fe5d0c9060e429122f77a5d77b849a23fa3fa954dbc6c57201b122fc879f8",
       "readme_url": "https://raw.githubusercontent.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/HEAD/README.md",
       "source_updated_at": "2026-10-02",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 568
     },
     "OSU-NLP-Group/awesome-agents4science": {
       "readme_sha256": "075ebfdae20bfc897c56b829e5c4a550f8412187f62db87dc460940cfa8bf44c",
       "readme_url": "https://raw.githubusercontent.com/OSU-NLP-Group/awesome-agents4science/HEAD/README.md",
       "source_updated_at": "2024-12-11",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 13
     },
     "zoedsy/awesome-science-agents": {
       "readme_sha256": "e633440f21a34ecbd4019bb5523e4e298b0a50dc61a5266dde12ad0954759627",
       "readme_url": "https://raw.githubusercontent.com/zoedsy/awesome-science-agents/HEAD/README.md",
       "source_updated_at": "2026-12-20",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 98
     },
     "ai4s-research/awesome-ai-for-science": {
-      "readme_sha256": "e05eb748d6b00e0e200ba07c06dadcabce118ca7130d822ad9b28e06ea34c682",
+      "readme_sha256": "ad87140b3750c6aae3d086563d58f5d6d28aca11beb9f1a9d2cfe41414732aee",
       "readme_url": "https://raw.githubusercontent.com/ai4s-research/awesome-ai-for-science/HEAD/README.md",
-      "source_updated_at": "2026-12-24",
-      "last_checked_at": "2026-12-25",
+      "source_updated_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 66
     },
     "tilde-lab/awesome-materials-informatics": {
       "readme_sha256": "2197f9ad58646a91c672b4967c7b2908c44c6070493655720144245a7216b5d6",
       "readme_url": "https://raw.githubusercontent.com/tilde-lab/awesome-materials-informatics/HEAD/README.md",
       "source_updated_at": "2026-11-24",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 3
     },
     "yboulaamane/awesome-drug-discovery": {
       "readme_sha256": "ee8bd3e489a81e40c47c0e86338f816394d6202a5725aeff83b3a7ab7cff08bd",
       "readme_url": "https://raw.githubusercontent.com/yboulaamane/awesome-drug-discovery/HEAD/README.md",
       "source_updated_at": "2026-12-02",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 0
     },
     "gudo7208/awesome-ai4cad": {
       "readme_sha256": "4f3352a7455c59003836076259461e596e7820395f1e997f07403d69e598bc99",
       "readme_url": "https://raw.githubusercontent.com/gudo7208/awesome-ai4cad/HEAD/README.md",
       "source_updated_at": "2026-12-15",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 598
     },
     "whut09/Awesome-AI-Engineering-Agents": {
       "readme_sha256": "e2e0a9be8ba3382e58903a2ee282827d3e475e40b35bb30d00693078d073cb8a",
       "readme_url": "https://raw.githubusercontent.com/whut09/Awesome-AI-Engineering-Agents/HEAD/README.md",
       "source_updated_at": "2026-12-21",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 253
     },
     "GeminiLight/awesome-ai-llm4education": {
       "readme_sha256": "7e00c7143888210d42d914f2bc8d4a11355d2633fbfa995caf865b7c6ab13476",
       "readme_url": "https://raw.githubusercontent.com/GeminiLight/awesome-ai-llm4education/HEAD/README.md",
       "source_updated_at": "2026-10-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 326
     },
     "Jeryi-Sun/LLM-and-Law": {
-      "readme_sha256": "6f64369472454482482817d127829fc69b7811302ad1644229e7283421f1f7fb",
+      "readme_sha256": "9615a9a40721f3edf44a7ebe5a6d3b16e8410c87ad39420fb956fa07f58a4d45",
       "readme_url": "https://raw.githubusercontent.com/Jeryi-Sun/LLM-and-Law/HEAD/README.md",
-      "source_updated_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
-      "candidate_count": 309
+      "source_updated_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
+      "candidate_count": 310
     },
     "FrederickPi1969/awesome-llm-for-finance": {
       "readme_sha256": "0d35195e588c9ba7295fd82cfe0b60d0e3bfe29639d8d0876888536ee28e7ab1",
       "readme_url": "https://raw.githubusercontent.com/FrederickPi1969/awesome-llm-for-finance/HEAD/README.md",
       "source_updated_at": "2026-05-21",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 55
     },
     "junhua/awesome-finance-ai-papers": {
       "readme_sha256": "86745540f567161e598adc582922b8d7f663a7f2aeab1fde4f9d54117da4b42d",
       "readme_url": "https://raw.githubusercontent.com/junhua/awesome-finance-ai-papers/HEAD/README.md",
       "source_updated_at": "2024-11-24",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 56
     },
     "ujjwaldhaka71/awesome-ai-finance": {
       "readme_sha256": "69d3e3b0203ac570f0c0c7070007c519edce0f655a35cc9f3d0dcb36e5723847",
       "readme_url": "https://raw.githubusercontent.com/ujjwaldhaka71/awesome-ai-finance/HEAD/README.md",
       "source_updated_at": "2026-03-30",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 1
     },
     "Jinfeng-Xu/Awesome-Multimodal-Recommender-Systems": {
       "readme_sha256": "f64ee33f659e27638d5cbdff85e1151d22ce1383306b283831f21926821f029a",
       "readme_url": "https://raw.githubusercontent.com/Jinfeng-Xu/Awesome-Multimodal-Recommender-Systems/HEAD/README.md",
       "source_updated_at": "2026-10-27",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 94
     },
     "ValueByte-AI/Awesome-LLM-in-Social-Science": {
       "readme_sha256": "eb5e56536ed1af89bd5b0a412e98ca2e53d1f3efe61f9bc6e5f6addd5236fd9e",
       "readme_url": "https://raw.githubusercontent.com/ValueByte-AI/Awesome-LLM-in-Social-Science/HEAD/README.md",
       "source_updated_at": "2026-12-13",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 235
     },
     "KeHang-Zhu/Awesome-LLM-for-Social-Science": {
       "readme_sha256": "9887efe40b92ec3c68181d60b60d7449a96a5f8169442878dbdee85e4b5cfdc8",
       "readme_url": "https://raw.githubusercontent.com/KeHang-Zhu/Awesome-LLM-for-Social-Science/HEAD/README.md",
       "source_updated_at": "2025-10-14",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 19
     },
     "ValueByte-AI/Awesome-LLM-Psychometrics": {
       "readme_sha256": "d8c52738321999b2da3f2f163487952a715031b193ab3a92b81792599e0f0c87",
       "readme_url": "https://raw.githubusercontent.com/ValueByte-AI/Awesome-LLM-Psychometrics/HEAD/readme.md",
       "source_updated_at": "2026-12-13",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 321
     },
     "Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models": {
       "readme_sha256": "b888c59624ecbd04ddc6768063c0314703555d8680092447c33b78fd2e407a4a",
       "readme_url": "https://raw.githubusercontent.com/Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models/HEAD/README.md",
       "source_updated_at": "2026-05-07",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 299
     },
     "zhengkai15/Awesome-Weather-Forecast": {
       "readme_sha256": "5715c2d29d1a8fcbd1f681f56caf7d0a3fe350c73330e5777e91560d03fb9b70",
       "readme_url": "https://raw.githubusercontent.com/zhengkai15/Awesome-Weather-Forecast/HEAD/README.md",
       "source_updated_at": "2026-08-04",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 95
     },
     "8kSec/awesome-ai-security": {
       "readme_sha256": "301079f5d7ef60c31e75baac3ca6f1982fdf37a248404182dc9db585bae9a04b",
       "readme_url": "https://raw.githubusercontent.com/8kSec/awesome-ai-security/HEAD/README.md",
       "source_updated_at": "2026-04-12",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 128
     },
     "scadastrangelove/awesome-ai-security-tools": {
       "readme_sha256": "9a77a4a7026ef8ceef4c6bd7f0bddb3f6957701e615589d5761238993d716043",
       "readme_url": "https://raw.githubusercontent.com/scadastrangelove/awesome-ai-security-tools/HEAD/README.md",
       "source_updated_at": "2026-12-22",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 12
     },
     "brinhosa/awesome-ai-security": {
       "readme_sha256": "deef11973b0b492d53ee529553b82f56775fb1256932a97067a108033bc27c43",
       "readme_url": "https://raw.githubusercontent.com/brinhosa/awesome-ai-security/HEAD/README.md",
       "source_updated_at": "2026-01-08",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 6
     },
     "AstraZeneca/awesome-drug-discovery-knowledge-graphs": {
       "readme_sha256": "d65f5514d2d90d54dd4c8340e0e69d4565bfcc2535aa1ac52b4f1c3abbae8205",
       "readme_url": "https://raw.githubusercontent.com/AstraZeneca/awesome-drug-discovery-knowledge-graphs/HEAD/README.md",
       "source_updated_at": "2026-07-27",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 1
     },
     "subinium/Awesome-Scientific-LLM-Benchmarks": {
       "readme_sha256": "f703a5c9916b777c8f36e60526db0007300c5208043daa8b6df2a042c4301613",
       "readme_url": "https://raw.githubusercontent.com/subinium/Awesome-Scientific-LLM-Benchmarks/HEAD/README.md",
       "source_updated_at": "2026-12-21",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 180
     },
     "Nanboy-Ronan/awesome-medical-imaging-agents": {
-      "readme_sha256": "adf0350a6d0fc46afb4393e1c106c91a6558170132c9b20961bece659efa0972",
+      "readme_sha256": "d3e69074e02393e573edb1a49879eea8caf2467b09e060e0cddaf9380adc7ed6",
       "readme_url": "https://raw.githubusercontent.com/Nanboy-Ronan/awesome-medical-imaging-agents/HEAD/README.md",
-      "source_updated_at": "2026-12-24",
-      "last_checked_at": "2026-12-25",
+      "source_updated_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 679
     },
     "tyang816/Awesome-TCM-LLM": {
       "readme_sha256": "66056d1fe1956c1b0bd59af53221d7474d3af23710eb3e7c852c043a0ab6d064",
       "readme_url": "https://raw.githubusercontent.com/tyang816/Awesome-TCM-LLM/HEAD/README.md",
       "source_updated_at": "2026-12-21",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 915
     },
     "Yuliang-Liu/AWESOME-OCR-LLM": {
       "readme_sha256": "cbb1146275b1a0128711b280073d85bc68404b1f261f0e588e66237f1766c407",
       "readme_url": "https://raw.githubusercontent.com/Yuliang-Liu/AWESOME-OCR-LLM/HEAD/README.md",
       "source_updated_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 802
     },
     "The-Martyr/Awesome-Multimodal-Reasoning": {
-      "readme_sha256": "5906d77243952b2d2f85b6220130aa3b33587c3729cf1872e720e6a59a7c7918",
+      "readme_sha256": "68826910180beaf2b81238af6599af8c0bfb1d9ad056bcdb3a2ba10ced019b75",
       "readme_url": "https://raw.githubusercontent.com/The-Martyr/Awesome-Multimodal-Reasoning/HEAD/README.md",
-      "source_updated_at": "2026-12-18",
-      "last_checked_at": "2026-12-25",
-      "candidate_count": 1205
+      "source_updated_at": "2026-12-26",
+      "last_checked_at": "2026-12-26",
+      "candidate_count": 1206
     },
     "ThreeSR/Awesome-Multimodal-Deep-Research": {
       "readme_sha256": "8eca76f528e94c455f590f327c9959a84df1c3bdf7f4f1ce767a97be9c00d502",
       "readme_url": "https://raw.githubusercontent.com/ThreeSR/Awesome-Multimodal-Deep-Research/HEAD/README.md",
       "source_updated_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 583
     },
     "tuteng0915/awesome-diffusion-ar": {
       "readme_sha256": "e57a3e64f5a659917aa7671fec4550f40853976ae6cf655e059a425ed27cfdef",
       "readme_url": "https://raw.githubusercontent.com/tuteng0915/awesome-diffusion-ar/HEAD/README.md",
       "source_updated_at": "2026-09-08",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 78
     },
     "firetix/awesome-cvpr-2026-papers": {
       "readme_sha256": "8d50f9b73561af2fa71c9f9f957eb330b5c55b242abd2ea53eb53f6b69e9a02e",
       "readme_url": "https://raw.githubusercontent.com/firetix/awesome-cvpr-2026-papers/HEAD/data/cvpr2026_papers.json",
       "source_updated_at": "2026-06-08",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 4069
     },
     "52CV/CVPR-2025-Papers": {
       "readme_sha256": "0ed607a56a557d3a615f4448f8fddb92ec9483b3682c7fc657d7dd9e6c50b93f",
       "readme_url": "https://raw.githubusercontent.com/52CV/CVPR-2025-Papers/HEAD/README.md",
       "source_updated_at": "2025-06-30",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 2884
     },
     "hzxie/Awesome-3D-Scene-Generation": {
       "readme_sha256": "02b261bcfc121a3373e974605e833c72be8a00d1917b8d86220af5e782dbc2cb",
       "readme_url": "https://raw.githubusercontent.com/hzxie/Awesome-3D-Scene-Generation/HEAD/README.md",
       "source_updated_at": "2026-12-03",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 582
     },
     "SIBench/Awesome-Visual-Spatial-Reasoning": {
       "readme_sha256": "86e5cebd2955c91bb753ad26466c32eee5a26d0ffce720eb768c42ef83578b39",
       "readme_url": "https://raw.githubusercontent.com/SIBench/Awesome-Visual-Spatial-Reasoning/HEAD/README.md",
       "source_updated_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 199
     },
     "linfei-mise/Awesome-AI-x-SS": {
       "readme_sha256": "4c19fe83a86da59e87c9dce6f53c8282dd5208ee810483a8812bdb8d69ed8a25",
       "readme_url": "https://raw.githubusercontent.com/linfei-mise/Awesome-AI-x-SS/HEAD/README.md",
       "source_updated_at": "2026-04-09",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 188
     },
     "yuanjiayiy/dope-ai4science-paper": {
       "readme_sha256": "8941a2a76ab66bfa1b683b1270d7618f3d9949e51e910b83a778cb99cc80ee23",
       "readme_url": "https://raw.githubusercontent.com/yuanjiayiy/dope-ai4science-paper/HEAD/README.md",
       "source_updated_at": "2026-04-08",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 19
     },
     "john852517791/awesome-fake-audio-detection": {
       "readme_sha256": "6ed8e9b67b38c93eeaab7a74ef4ed371b1403fe391c1270fff2db61acacb89d1",
       "readme_url": "https://raw.githubusercontent.com/john852517791/awesome-fake-audio-detection/HEAD/README.md",
       "source_updated_at": "2026-11-10",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 501
     },
     "TalEliyahu/Awesome-AI-Security": {
       "readme_sha256": "c0033c2851c7936bdc18b61eb3479b7df8b62e29bc090157ed2175f3b47646b8",
       "readme_url": "https://raw.githubusercontent.com/TalEliyahu/Awesome-AI-Security/HEAD/Research_Papers.md",
       "source_updated_at": "2026-07-18",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 55
     },
     "Xnhyacinth/Awesome-LLM-Long-Context-Modeling": {
       "readme_sha256": "3ce6561c6afb4d066b3294503910d51fb765078d847a82e9834ec3a45bd3930e",
       "readme_url": "https://raw.githubusercontent.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling/HEAD/README.md",
       "source_updated_at": "2026-12-24",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 2831
     },
     "mbzuai-oryx/Awesome-LLM-Post-training": {
       "readme_sha256": "adce6eff9b83d616640c2ff4ddc34ff3ba5c82d194dd4ecbdebdda29c9088ed0",
       "readme_url": "https://raw.githubusercontent.com/mbzuai-oryx/Awesome-LLM-Post-training/HEAD/README.md",
       "source_updated_at": "2026-09-05",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 161
     },
     "FDU-INS/awesome-financial-llm-trustworthiness-benchmarks": {
       "readme_sha256": "1335e427a981d703805b6c5d15c425a919af384461395848326bb4e858eb25eb",
       "readme_url": "https://raw.githubusercontent.com/FDU-INS/awesome-financial-llm-trustworthiness-benchmarks/HEAD/README.md",
       "source_updated_at": "2026-09-17",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "candidate_count": 93
     }
   },
-  "last_run_at": "2026-12-25",
+  "last_run_at": "2026-12-26",
   "failures": [],
   "since_year": 2025
 }
